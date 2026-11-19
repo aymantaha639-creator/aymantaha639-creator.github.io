@@ -248,7 +248,7 @@ details.coll .coll-body{padding:12px 14px 14px}
 .video-caption{font-size:13px;color:var(--muted);margin:0 0 14px;line-height:1.45}
 
 </style>
-</head>
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0f4c81"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="בנק הרדמה"></head>
 <body>
 <div class="app">
   <header class="topbar">
@@ -1113,5 +1113,5 @@ document.getElementById('btnStartBuilt').onclick = startBuiltSession;
 document.getElementById('qBadge').onclick = ()=>{ renderNav(); showScreen('screenNav'); };
 
 </script>
-</body>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script></body>
 </html>

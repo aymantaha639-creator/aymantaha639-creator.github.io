@@ -1,0 +1,1 @@
+{"name": "בנק שאלות הרדמה", "short_name": "בנק הרדמה", "start_url": "./", "scope": "./", "display": "standalone", "dir": "rtl", "lang": "he", "background_color": "#ffffff", "theme_color": "#0f4c81", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
