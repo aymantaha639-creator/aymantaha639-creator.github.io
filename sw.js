@@ -1,4 +1,4 @@
-const CACHE='qbank-v77';
+const CACHE='qbank-v78';
 const CORE=['./','./index.html','./manifest.json','./icon.svg'];
 const VIDS=[139,142,143,144,145,146].map(n=>'./videos/june2025/q'+n+'.mp4');
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE).then(()=>Promise.all(VIDS.map(v=>c.add(v).catch(()=>{})))))) ;self.skipWaiting();});
